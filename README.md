@@ -8,15 +8,15 @@
 <h3 align="center">I'm a dynamic Software Developer from Ranchi with a passion for continual learning and innovation.</h3>
 <img src="https://camo.githubusercontent.com/10b2d4e80487e1d9cd086ce8619e15740a1bd22c6462f6be13df93ee684deb7b/68747470733a2f2f616e616c7974696373696e6469616d61672e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f31322f646576656c6f7065722d6472696262626c652e676966" width="300" align="right"/>
 
-- 🔭 I’m currently working on [Net Banking Web App](https://github.com/KaustubhOO7/NetBankingApplication.git)
+- 🔭 I’m currently working on [Chat Application](https://onechatcloud.org/)
 
 - 🌱 I’m currently learning **JavaScript and Frontend Technologies.**
 
-- 💬 Ask me about **Java, HTML, CSS and Spring-Boot**
+- 💬 Ask me about **Java, HTML, CSS, JavaScript, React.js,**
 
 - 📫 How to reach me **sharma.kaustubh.777@gmail.com**
 
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1ta8RxRGdXVmwgyz5QYiASzc67jDYJrkY/view?usp=drive_link)
+- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/14B0-HuJNtSgopfsTQvs3gmcHzYBAGava/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
