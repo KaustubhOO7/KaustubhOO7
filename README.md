@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋, I'm Kaustubh Sharma</h1>
 <h3 align="center">I'm a dynamic Software Developer from Bangalore with a passion for continual learning and innovation.</h3>
 
-- 🔭 I’m currently working on [Chat Application](https://onechatcloud.org/)
+- 🔭 I’m currently working on [OneChat - A real time chat application](https://onechatcloud.org/)
 
 - 🌱 I’m currently learning **JavaScript and Frontend Technologies.**
 
