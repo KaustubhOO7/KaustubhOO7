@@ -15,7 +15,7 @@
 
 - 📫 How to reach me **sharma.kaustubh.777@gmail.com**
 
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1Ib639CteeZ3037859l5_QY7qfQ5HTjqM/view?usp=drive_link)
+- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1n_Wl2HBsH0eMlB4fTng0cDg33hIj7sy-/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
